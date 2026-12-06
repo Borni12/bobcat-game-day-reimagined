@@ -4,6 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Bobcat Game Day Reimagined — Group JETS (COMM 1310.001)</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23501214'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%23d4b46a' stroke-width='3'/%3E%3Cellipse cx='32' cy='24' rx='18' ry='10' fill='%231e6b43' stroke='%23d4b46a' stroke-width='2'/%3E%3Cline x1='32' y1='14' x2='32' y2='34' stroke='%23ffffff' stroke-width='1.5'/%3E%3Ctext x='32' y='52' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='15' fill='%23d4b46a'%3EJETS%3C/text%3E%3C/svg%3E" />
 <style>
   :root {
     --maroon: #501214;
@@ -171,29 +172,31 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 16px 20px 12px;
+    padding: clamp(10px, 1.5vw, 18px) clamp(10px, 1.8vw, 20px) 12px;
     gap: 16px;
   }
 
   .deck-stage {
+    flex: 1 1 auto;
     width: 100%;
     max-width: 1240px;
-    aspect-ratio: 16 / 9;
+    min-width: 0;
+    min-height: min(675px, calc(100vh - 132px));
     position: relative;
     border-radius: 18px;
-    overflow: hidden;
     box-shadow: var(--shadow), 0 0 0 1px rgba(212, 180, 106, 0.28);
     background: var(--cream);
   }
 
   .slide {
-    position: absolute;
-    inset: 0;
+    position: relative;
+    width: 100%;
+    min-height: min(675px, calc(100vh - 132px));
     display: none;
     flex-direction: column;
     background: var(--cream);
-    padding: 24px 36px 20px;
-    overflow: hidden;
+    border-radius: 18px;
+    padding: clamp(16px, 2vw, 24px) clamp(16px, 2.6vw, 36px) clamp(14px, 1.6vw, 20px);
   }
 
   .slide.active {
@@ -211,6 +214,8 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
     margin-bottom: 12px;
     padding-bottom: 9px;
     border-bottom: 2px solid var(--border);
@@ -271,8 +276,10 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
     padding-top: 9px;
-    margin-top: 9px;
+    margin-top: 10px;
     border-top: 1px solid var(--border);
     font-size: 11.2px;
     color: var(--muted);
@@ -696,6 +703,48 @@
     font-weight: 600;
   }
 
+  /* Responsive Screen Breakpoints (Never Clip Text on Any Screen) */
+  .stage-wrap > *, .deck-stage, .slide, .slide-body > *, .s1-hero > *, .s2-grid > *, .s3-grid > *, .s4-futures > *, .s5-grid > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+  svg { max-width: 100%; height: auto; display: block; }
+
+  @media screen and (max-width: 1160px) {
+    .stage-wrap { flex-direction: column; align-items: center; }
+    .notes-drawer { width: 100%; max-width: 1240px; max-height: none; }
+    .deck-stage, .slide { min-height: auto; }
+  }
+
+  @media screen and (max-width: 900px) {
+    .topbar { padding: 10px 10px; justify-content: center; gap: 8px; }
+    .brand { width: 100%; justify-content: center; text-align: center; flex-wrap: wrap; }
+    .slide-pills, .controls { justify-content: center; max-width: 100%; }
+    .stage-wrap { padding: 10px; }
+    .slide { padding: 14px 13px; border-radius: 14px; }
+    .s1-hero { padding: 15px 14px; gap: 14px; }
+    .s1-hero,
+    .s2-grid,
+    .s3-grid,
+    .s4-futures,
+    .s5-grid,
+    .tension-pair,
+    .journey-strip,
+    .action-cards,
+    .rubric-grid { grid-template-columns: 1fr !important; }
+    .roadmap-bar { grid-template-columns: repeat(2, 1fr); }
+    .metric-grid { grid-template-columns: 1fr; }
+    .slide-title { font-size: clamp(19px, 5vw, 26px); }
+    .s1-title { font-size: clamp(23px, 6vw, 32px); }
+  }
+
+  @media screen and (max-width: 520px) {
+    .roadmap-bar { grid-template-columns: 1fr; }
+    .speaker-chip, .monroe-tag { font-size: 10.5px; }
+    .pill-btn, .ctrl-btn { font-size: 11px; padding: 4px 8px; }
+    .bottombar { justify-content: center; text-align: center; padding: 6px 12px 12px; }
+  }
+
   /* Print Styles: Clean 5-Page 16:9 PDF Export */
   .print-only { display: none; }
   @page {
@@ -872,7 +921,7 @@
         <span class="speaker-chip">Speaker 2: Sam <span>• 0:55–2:20</span></span>
       </div>
 
-      <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:10px;">
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:10px; flex-wrap:wrap;">
         <div>
           <h2 class="slide-title">Why Tailgate Changes Hurt Turnout &amp; Second-Half Energy</h2>
           <p class="slide-subtitle">Students lost a student-led social hub before kickoff—while official stadium ticket scans mask student-section exits.</p>
@@ -1089,7 +1138,7 @@
         <span class="speaker-chip">Speaker 4: Evelyn <span>• 3:50–5:10</span></span>
       </div>
 
-      <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:12px;">
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:12px; flex-wrap:wrap;">
         <div>
           <h2 class="slide-title">What Could This Pilot Change for Bobcat Game Days?</h2>
           <p class="slide-subtitle">Comparing a jointly tested pilot trial against keeping the status quo unchanged.</p>
@@ -1277,7 +1326,11 @@
 
 <footer class="bottombar">
   <div>Shortcuts: <strong>&larr; / &rarr;</strong> Slides &bull; <strong>N</strong> Speaker Notes &bull; <strong>R</strong> Rubric &amp; APA &bull; <strong>F</strong> Fullscreen</div>
-  <div id="slideCounter">Slide 1 / 5</div>
+  <div style="display:flex; align-items:center; gap:8px;">
+    <button class="ctrl-btn" onclick="goSlide(current - 1)">&larr; Prev</button>
+    <span id="slideCounter">Slide 1 / 5</span>
+    <button class="ctrl-btn" onclick="goSlide(current + 1)">Next &rarr;</button>
+  </div>
 </footer>
 
 <div id="toast" class="toast"></div>
