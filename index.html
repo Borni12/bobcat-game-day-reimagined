@@ -790,11 +790,11 @@
   </div>
 
   <nav class="slide-pills" aria-label="Slide navigation">
-    <button class="pill-btn active" onclick="goSlide(0)">1. Attention</button>
-    <button class="pill-btn" onclick="goSlide(1)">2. Need</button>
-    <button class="pill-btn" onclick="goSlide(2)">3. Satisfaction</button>
-    <button class="pill-btn" onclick="goSlide(3)">4. Visualization</button>
-    <button class="pill-btn" onclick="goSlide(4)">5. Action</button>
+    <button class="pill-btn active" onclick="goSlide(0)">1. Welcome</button>
+    <button class="pill-btn" onclick="goSlide(1)">2. The Problem</button>
+    <button class="pill-btn" onclick="goSlide(2)">3. Pilot Plan</button>
+    <button class="pill-btn" onclick="goSlide(3)">4. Two Futures</button>
+    <button class="pill-btn" onclick="goSlide(4)">5. Your Move</button>
   </nav>
 
   <div class="controls">
@@ -815,29 +815,29 @@
 <main class="stage-wrap">
   <div class="deck-stage" id="deckStage">
 
-    <!-- ==================== SLIDE 1: ATTENTION ==================== -->
+    <!-- ==================== SLIDE 1: WELCOME & PROPOSITION ==================== -->
     <section class="slide active" data-slide="0">
       <div class="slide-top">
-        <span class="monroe-tag">Monroe Step 1 • Attention &amp; Proposition</span>
-        <span class="speaker-chip">Speaker 1: Tamjid Islam Bornil <span>• 0:00–0:55</span></span>
+        <span class="monroe-tag">Texas State University • Topic: Proud</span>
+        <span class="speaker-chip">Group JETS <span>• COMM 1310.001</span></span>
       </div>
 
       <div class="s1-hero">
         <div>
-          <span style="font-size:11.5px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold-bright);">
-            Texas State University • Topic Category: Proud
-          </span>
+          <div style="display:inline-flex; flex-wrap:wrap; align-items:center; gap:6px; background:rgba(212,180,106,0.16); border:1px solid rgba(212,180,106,0.45); border-radius:999px; padding:4px 12px; font-size:11.5px; font-weight:700; color:var(--gold-bright); margin-bottom:4px;">
+            Meet Group JETS: Tamjid Islam Bornil &bull; Sam &bull; Jackson &bull; Evelyn
+          </div>
           <h1 class="s1-title">Bobcat Game Day <em>Reimagined</em></h1>
           <div class="hook-box">
             <strong>Show of Hands:</strong> How many of you would arrive early on a Saturday for a pregame tailgate that <em>students actually help plan</em>?
           </div>
           <div class="tab-row no-print" style="margin-bottom:7px;">
-            <button class="poll-btn ghost" onclick="setPropFocus('all')">Full Proposition</button>
-            <button class="poll-btn ghost" onclick="setPropFocus('prob')">Highlight Problem</button>
-            <button class="poll-btn ghost" onclick="setPropFocus('sol')">Highlight Solution</button>
+            <button class="poll-btn ghost" onclick="setPropFocus('all')">Full Idea</button>
+            <button class="poll-btn ghost" onclick="setPropFocus('prob')">The Problem</button>
+            <button class="poll-btn ghost" onclick="setPropFocus('sol')">Our Pilot Fix</button>
           </div>
           <div class="prop-box" id="propBox">
-            <strong>Problem &rarr; Solution Proposition:</strong> <span id="propProb">Replacing traditional Lot 5 tailgates with centralized Boko’s Backyard reduced student buy-in and game-day momentum.</span> <span id="propSol">Texas State should launch a <strong>2–3 game regulated, student–staff tailgate pilot near Lot 5</strong> (pending university approval).</span>
+            <strong>Our Idea:</strong> <span id="propProb">Replacing traditional Lot 5 tailgates with centralized Boko’s Backyard reduced student buy-in and game-day momentum.</span> <span id="propSol">Texas State should launch a <strong>2–3 game regulated, student–staff tailgate pilot near Lot 5</strong> (pending university approval).</span>
           </div>
         </div>
 
@@ -882,43 +882,43 @@
 
       <div class="roadmap-bar">
         <button class="roadmap-step current" onclick="goSlide(0)">
-          <div class="num">1 • Attention</div>
-          <div class="lbl">Hook &amp; Proposition</div>
-          <div class="who">Tamjid (0:00–0:55)</div>
+          <div class="num">1 • Welcome</div>
+          <div class="lbl">The Game-Day Spark</div>
+          <div class="who">Tamjid</div>
         </button>
         <button class="roadmap-step" onclick="goSlide(1)">
-          <div class="num">2 • Need</div>
-          <div class="lbl">Lot 5 Shift &amp; Drop-off</div>
-          <div class="who">Sam (0:55–2:20)</div>
+          <div class="num">2 • The Problem</div>
+          <div class="lbl">Why Stands Thin Out</div>
+          <div class="who">Sam</div>
         </button>
         <button class="roadmap-step" onclick="goSlide(2)">
-          <div class="num">3 • Satisfaction</div>
-          <div class="lbl">Joint Pilot &amp; Safety</div>
-          <div class="who">Jackson (2:20–3:50)</div>
+          <div class="num">3 • Pilot Plan</div>
+          <div class="lbl">Student Voice + Safety</div>
+          <div class="who">Jackson</div>
         </button>
         <button class="roadmap-step" onclick="goSlide(3)">
-          <div class="num">4 • Visualization</div>
-          <div class="lbl">Two Game-Day Futures</div>
-          <div class="who">Evelyn (3:50–5:10)</div>
+          <div class="num">4 • Two Futures</div>
+          <div class="lbl">What Could Change</div>
+          <div class="who">Evelyn</div>
         </button>
         <button class="roadmap-step" onclick="goSlide(4)">
-          <div class="num">5 • Action</div>
-          <div class="lbl">Feedback &amp; 4Q Pledge</div>
-          <div class="who">Tamjid (5:10–6:00)</div>
+          <div class="num">5 • Your Move</div>
+          <div class="lbl">Join the 4Q Pledge</div>
+          <div class="who">Tamjid</div>
         </button>
       </div>
 
       <div class="slide-footer">
-        <span>Group JETS: Tamjid Islam Bornil, Sam, Jackson, Evelyn</span>
+        <span>Group JETS: Tamjid Islam Bornil, Sam, Jackson &amp; Evelyn</span>
         <span>Slide 1 of 5 • Conceptual stadium graphic</span>
       </div>
     </section>
 
-    <!-- ==================== SLIDE 2: NEED ==================== -->
+    <!-- ==================== SLIDE 2: THE PROBLEM ==================== -->
     <section class="slide" data-slide="1">
       <div class="slide-top">
-        <span class="monroe-tag">Monroe Step 2 • Need (The Problem)</span>
-        <span class="speaker-chip">Speaker 2: Sam <span>• 0:55–2:20</span></span>
+        <span class="monroe-tag">Part 1 • Why Game Days Feel Different</span>
+        <span class="speaker-chip">Presented by Sam</span>
       </div>
 
       <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:10px; flex-wrap:wrap;">
@@ -975,10 +975,11 @@
           <div>
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
               <strong style="font-size:13px; color:var(--maroon-deep);">Measurement Gap: Total Scans vs. Student Presence</strong>
-              <span style="font-size:10px; background:var(--gold-light); color:var(--maroon); padding:2px 8px; border-radius:999px; font-weight:700;">Interactive Model</span>
+              <span style="font-size:10px; background:var(--gold-light); color:var(--maroon); padding:2px 8px; border-radius:999px; font-weight:700;">Conceptual Model</span>
             </div>
             <p style="font-size:11.5px; color:var(--muted); margin-bottom:4px;">
-              Click any quarter on the curve below to inspect the gap between ticket scans and second-half student retention.
+              <span class="no-print">Click any quarter on the curve to explore why box-office ticket scans mask second-half student exits.</span>
+              <span class="print-only">Official box-office scans count total stadium entry once—they do not measure second-half student retention.</span>
             </p>
           </div>
 
@@ -1019,11 +1020,11 @@
       </div>
     </section>
 
-    <!-- ==================== SLIDE 3: SATISFACTION ==================== -->
+    <!-- ==================== SLIDE 3: PILOT PLAN ==================== -->
     <section class="slide" data-slide="2">
       <div class="slide-top">
-        <span class="monroe-tag">Monroe Step 3 • Satisfaction (The Solution)</span>
-        <span class="speaker-chip">Speaker 3: Jackson <span>• 2:20–3:50</span></span>
+        <span class="monroe-tag">Part 2 • Our Joint Lot 5 Pilot Plan</span>
+        <span class="speaker-chip">Presented by Jackson</span>
       </div>
 
       <h2 class="slide-title">Joint Student–Staff Pilot Near Lot 5 (2–3 Home Games)</h2>
@@ -1032,7 +1033,7 @@
       <div class="slide-body s3-grid">
         <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
-            <strong style="font-size:13px; color:var(--maroon-deep);">Conceptual Pilot Lot Blueprint (Click Any Zone)</strong>
+            <strong style="font-size:13px; color:var(--maroon-deep);">Conceptual Pilot Lot Blueprint <span class="no-print">(Click Any Zone)</span></strong>
             <span style="font-size:10px; background:var(--maroon); color:#fff; padding:2px 8px; border-radius:999px; font-weight:700;">Subject to Approval</span>
           </div>
 
@@ -1073,7 +1074,7 @@
           </svg>
 
           <div id="zoneInspector" class="zone-inspector">
-            <strong>Click any zone above:</strong> Single check-in entrance with 21+ ID wristband verification enforces Texas State’s Alcoholic Beverage Policy (UPPS 05.03.03) while keeping student programming vibrant.
+            <span class="no-print"><strong>Click any zone above:</strong> </span><span class="print-only"><strong>Safety &amp; Policy Alignment (UPPS 05.03.03):</strong> </span>Single check-in entrance with 21+ ID wristband verification enforces Texas State’s Alcoholic Beverage Policy (UPPS 05.03.03) while keeping student programming vibrant.
           </div>
 
           <div class="safety-pills no-print">
@@ -1131,11 +1132,11 @@
       </div>
     </section>
 
-    <!-- ==================== SLIDE 4: VISUALIZATION ==================== -->
+    <!-- ==================== SLIDE 4: TWO FUTURES ==================== -->
     <section class="slide" data-slide="3">
       <div class="slide-top">
-        <span class="monroe-tag">Monroe Step 4 • Visualization (Two Futures)</span>
-        <span class="speaker-chip">Speaker 4: Evelyn <span>• 3:50–5:10</span></span>
+        <span class="monroe-tag">Part 3 • Two Saturdays to Picture</span>
+        <span class="speaker-chip">Presented by Evelyn</span>
       </div>
 
       <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:12px; flex-wrap:wrap;">
@@ -1210,11 +1211,11 @@
       </div>
     </section>
 
-    <!-- ==================== SLIDE 5: ACTION ==================== -->
+    <!-- ==================== SLIDE 5: YOUR MOVE ==================== -->
     <section class="slide" data-slide="4">
       <div class="slide-top">
-        <span class="monroe-tag">Monroe Step 5 • Conclusion &amp; Call to Action</span>
-        <span class="speaker-chip">Speaker 1: Tamjid Islam Bornil <span>• 5:10–6:00</span></span>
+        <span class="monroe-tag">Final Call • Let’s Bring Bobcats Together</span>
+        <span class="speaker-chip">Presented by Tamjid</span>
       </div>
 
       <h2 class="slide-title">Let’s Test Student Voice &amp; Safety Together</h2>
@@ -1756,14 +1757,15 @@
 
       // ---- SLIDE 1 ----
       const s1 = pptx.addSlide();
-      addChrome(s1, 'MONROE STEP 1 • ATTENTION & PROPOSITION', 'Speaker 1: Tamjid Islam Bornil • 0:00–0:55', null, null,
-        'Group JETS: Tamjid Islam Bornil, Sam, Jackson, Evelyn', 'Slide 1 of 5 • Conceptual stadium graphic');
+      addChrome(s1, 'TEXAS STATE UNIVERSITY • TOPIC: PROUD', 'Group JETS • COMM 1310.001', null, null,
+        'Group JETS: Tamjid Islam Bornil, Sam, Jackson & Evelyn', 'Slide 1 of 5 • Conceptual stadium graphic');
       s1.addShape(pptx.ShapeType.roundRect, { x: 0.5, y: 0.84, w: 12.33, h: 4.88, fill: { color: C.maroonDeep }, line: { color: C.gold, pt: 1.2 }, rectRadius: 0.08 });
-      s1.addText('TEXAS STATE UNIVERSITY • TOPIC CATEGORY: PROUD', { x: 0.88, y: 1.12, w: 6.5, h: 0.3, fontFace: 'Calibri', fontSize: 11, bold: true, color: C.goldBright });
+      s1.addShape(pptx.ShapeType.roundRect, { x: 0.88, y: 1.06, w: 6.45, h: 0.34, fill: { color: '4A1A1D' }, line: { color: C.gold, pt: 0.8 }, rectRadius: 0.2 });
+      s1.addText('Meet Group JETS: Tamjid Islam Bornil • Sam • Jackson • Evelyn', { x: 0.98, y: 1.06, w: 6.25, h: 0.34, fontFace: 'Calibri', fontSize: 11, bold: true, color: C.goldBright, valign: 'middle' });
       s1.addText([
         { text: 'Bobcat Game Day ', options: { fontSize: 36, bold: true, color: C.white } },
         { text: 'Reimagined', options: { fontSize: 36, bold: true, color: C.goldBright } }
-      ], { x: 0.88, y: 1.46, w: 6.6, h: 0.72, fontFace: 'Calibri' });
+      ], { x: 0.88, y: 1.48, w: 6.6, h: 0.72, fontFace: 'Calibri' });
       s1.addShape(pptx.ShapeType.roundRect, { x: 0.88, y: 2.34, w: 6.45, h: 0.96, fill: { color: '522022' }, rectRadius: 0.06 });
       s1.addShape(pptx.ShapeType.rect, { x: 0.88, y: 2.34, w: 0.07, h: 0.96, fill: { color: C.goldBright } });
       s1.addText([
@@ -1774,7 +1776,7 @@
 
       s1.addShape(pptx.ShapeType.roundRect, { x: 0.88, y: 3.48, w: 6.45, h: 1.45, fill: { color: '28080A' }, line: { color: C.gold, pt: 1 }, rectRadius: 0.08 });
       s1.addText([
-        { text: 'Problem → Solution Proposition: ', options: { bold: true, color: C.goldBright } },
+        { text: 'Our Idea: ', options: { bold: true, color: C.goldBright } },
         { text: 'Replacing traditional Lot 5 tailgates with centralized Boko’s Backyard reduced student buy-in and game-day momentum. Texas State should launch a ', options: { color: C.white } },
         { text: '2–3 game regulated, student–staff tailgate pilot near Lot 5', options: { bold: true, color: C.goldBright } },
         { text: ' (pending university approval).', options: { color: C.white } }
@@ -1784,11 +1786,11 @@
       if (stadiumImg) s1.addImage({ data: stadiumImg, x: 7.72, y: 1.80, w: 4.66, h: 2.28 });
 
       const steps = [
-        ['1 • ATTENTION', 'Hook & Proposition', 'Tamjid (0:00–0:55)', true],
-        ['2 • NEED', 'Lot 5 Shift & Drop-off', 'Sam (0:55–2:20)', false],
-        ['3 • SATISFACTION', 'Joint Pilot & Safety', 'Jackson (2:20–3:50)', false],
-        ['4 • VISUALIZATION', 'Two Game-Day Futures', 'Evelyn (3:50–5:10)', false],
-        ['5 • ACTION', 'Feedback & 4Q Pledge', 'Tamjid (5:10–6:00)', false]
+        ['1 • WELCOME', 'The Game-Day Spark', 'Tamjid', true],
+        ['2 • THE PROBLEM', 'Why Stands Thin Out', 'Sam', false],
+        ['3 • PILOT PLAN', 'Student Voice + Safety', 'Jackson', false],
+        ['4 • TWO FUTURES', 'What Could Change', 'Evelyn', false],
+        ['5 • YOUR MOVE', 'Join the 4Q Pledge', 'Tamjid', false]
       ];
       steps.forEach(([n, lbl, who, cur], i) => {
         const x = 0.5 + i * 2.49;
@@ -1799,11 +1801,11 @@
           { text: who, options: { fontSize: 10.5, color: C.muted } }
         ], { x: x + 0.12, y: 5.95, w: 2.15, h: 0.80, fontFace: 'Calibri' });
       });
-      s1.addNotes('Speaker: Tamjid (0:00–0:55). Ask show-of-hands question and pause 6–8s without inventing a poll %. Establish relevance & credibility. State Problem/Solution proposition & preview. Handoff to Sam.');
+      s1.addNotes('Speaker: Tamjid (0:00–0:55). Introduce Group JETS (Tamjid, Sam, Jackson, Evelyn). Ask show-of-hands question and pause 6–8s without inventing a poll %. Establish relevance & credibility. State Problem/Solution proposition & preview. Handoff to Sam.');
 
       // ---- SLIDE 2 ----
       const s2 = pptx.addSlide();
-      addChrome(s2, 'MONROE STEP 2 • NEED (THE PROBLEM)', 'Speaker 2: Sam • 0:55–2:20',
+      addChrome(s2, 'PART 1 • WHY GAME DAYS FEEL DIFFERENT', 'Presented by Sam',
         'Why Tailgate Changes Hurt Turnout & Second-Half Energy',
         'Students lost a student-led social hub before kickoff—while official stadium ticket scans mask student-section exits.',
         'Sources: Yum (2026); Wakefield (2016, Journal of Sport Management); TXST Athletics (2026a, 2026b)',
@@ -1851,7 +1853,7 @@
 
       // ---- SLIDE 3 ----
       const s3 = pptx.addSlide();
-      addChrome(s3, 'MONROE STEP 3 • SATISFACTION (THE SOLUTION)', 'Speaker 3: Jackson • 2:20–3:50',
+      addChrome(s3, 'PART 2 • OUR JOINT LOT 5 PILOT PLAN', 'Presented by Jackson',
         'Joint Student–Staff Pilot Near Lot 5 (2–3 Home Games)',
         'Co-designed rules 30 days ahead pair student autonomy with TXST safety compliance (UPPS 05.03.03) and measurable tracking.',
         'Sources: JETS Problem-Solving Report; TXST Alcoholic Beverage Policy (UPPS 05.03.03, 2026); Yum (2026)',
@@ -1902,7 +1904,7 @@
 
       // ---- SLIDE 4 ----
       const s4 = pptx.addSlide();
-      addChrome(s4, 'MONROE STEP 4 • VISUALIZATION (TWO FUTURES)', 'Speaker 4: Evelyn • 3:50–5:10',
+      addChrome(s4, 'PART 3 • TWO SATURDAYS TO PICTURE', 'Presented by Evelyn',
         'What Could This Pilot Change for Bobcat Game Days?',
         'Comparing a jointly tested pilot trial against keeping the status quo unchanged.',
         'Sources: Coryell (Sept. 7, 2026); TXST Alumni Association Game Day Guide; Yum (2026); JETS Report',
@@ -1963,7 +1965,7 @@
 
       // ---- SLIDE 5 ----
       const s5 = pptx.addSlide();
-      addChrome(s5, 'MONROE STEP 5 • CONCLUSION & CALL TO ACTION', 'Speaker 1: Tamjid Islam Bornil • 5:10–6:00',
+      addChrome(s5, 'FINAL CALL • LET’S BRING BOBCATS TOGETHER', 'Presented by Tamjid',
         'Let’s Test Student Voice & Safety Together',
         'We don’t have to choose between campus safety and Bobcat spirit—a 2–3 game joint pilot gives us real answers.',
         'Group JETS • Tamjid, Sam, Jackson, Evelyn • COMM 1310.001',
